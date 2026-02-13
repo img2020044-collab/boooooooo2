@@ -57,7 +57,11 @@ const Cell = ({ counter, setCounter, indexN, dump = [], setDump, file }) => {
   return (
     <>
       <div className="flip-wrapper">
-        <div className="card-container">
+        <div
+          className="card-container"
+          style={{ cursor: "pointer" }}
+          onClick={handleFlip}
+        >
           <div
             className={`card ${dump[indexN]?.flipState === 2 ? "flipped" : ""}`}
           >
@@ -83,13 +87,13 @@ const Cell = ({ counter, setCounter, indexN, dump = [], setDump, file }) => {
           </div>
         </div>
 
-        <button
+        {/* <button
           className={`flip-button ${!file?.clickable ? "disabled" : ""}`}
           onClick={handleFlip}
           disabled={!file?.clickable}
         >
           {file?.clickable ? "Click to Flip" : "Matched"}
-        </button>
+        </button> */}
       </div>
 
       {/* ✨ Minimal Celebration Modal */}
