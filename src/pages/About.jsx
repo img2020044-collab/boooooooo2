@@ -5,7 +5,6 @@ import { useLocation } from "react-router-dom";
 import { list2 } from "../list2";
 import { list } from "../list";
 import "./About.css";
-import Header from "../Header/Header";
 
 const About = () => {
   const location = useLocation();
@@ -151,6 +150,7 @@ const About = () => {
 };
 
 export default About;
+
 
 
 
